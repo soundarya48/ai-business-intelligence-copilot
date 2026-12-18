@@ -1,0 +1,156 @@
+
+/* Gemini AI Response Box */
+
+.ai-answer-box {
+    width: 100%;
+    min-height: 10px;
+    height: auto;
+
+    padding: 30px;
+
+    background-color: #ffffff;
+
+    border-radius: 15px;
+
+    border: 1px solid #e0e0e0;
+
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+
+    font-size: 17px;
+
+    line-height: 1.8;
+
+    color: #333333;
+
+    white-space: pre-wrap;
+
+    overflow-wrap: anywhere;
+
+    word-break: normal;
+
+    box-sizing: border-box;
+
+    margin-top: 20px;
+    margin-bottom: 30px;
+}
+
+/* Headings inside AI response */
+
+.ai-answer-box h1,
+.ai-answer-box h2,
+.ai-answer-box h3 {
+    color: #1e3a8a;
+    margin-top: 25px;
+    margin-bottom: 15px;
+}
+
+/* Paragraph spacing */
+
+.ai-answer-box p {
+    margin-bottom: 18px;
+}
+
+/* Lists */
+
+.ai-answer-box ul,
+.ai-answer-box ol {
+    padding-left: 30px;
+    margin-bottom: 20px;
+}
+
+/* Tables */
+
+.ai-answer-box table {
+    width: 10%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+.ai-answer-box th,
+.ai-answer-box td {
+    border: 1px solid #dddddd;
+    padding: 12px;
+    text-align: left;
+}
+
+/* Mobile responsive */
+
+@media (max-width: 768px) {
+    .ai-answer-box {
+        padding: 18px;
+        font-size: 15px;
+        min-height: 250px;
+    }
+}
+
+
+.kpi-container {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    justify-content: space-between;
+    align-items: stretch;
+    gap: 20px;
+    width: 100%;
+    margin: 20px 0;
+}
+
+.kpi-card {
+    flex: 1 1 0;
+    min-width: 0;
+    background-color: #ffffff;
+    padding: 25px 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.kpi-card p {
+    color: #666666;
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.kpi-card h2 {
+    color: #2563eb;
+    font-size: 26px;
+    margin: 0;
+}
+
+@media (max-width: 600px) {
+    .kpi-container {
+        flex-wrap: wrap !important;
+    }
+
+    .kpi-card {
+        flex: 1 1 100%;
+    }
+}
+
+.chart-container {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    width: 100%;
+    margin: 25px 0;
+}
+
+.chart-card {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    min-width: 0;
+}
+
+.chart-card h2 {
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+@media (max-width: 768px) {
+    .chart-container {
+        grid-template-columns: 1fr;
+    }
+}

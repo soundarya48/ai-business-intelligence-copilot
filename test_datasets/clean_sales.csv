@@ -1,0 +1,6 @@
+Order_ID,Customer_ID,Date,Region,Product,Sales,Cost
+101,C1,2026-01-01,North,Laptop,50000,40000
+102,C2,2026-01-05,South,Mouse,1500,800
+103,C3,2026-02-10,East,Keyboard,3000,1800
+104,C4,2026-02-15,West,Laptop,45000,35000
+105,C5,2026-03-01,North,Mouse,2000,1000

@@ -1,0 +1,11 @@
+
+dash
+pandas
+numpy
+plotly
+openpyxl
+google-genai
+python-dotenv
+matplotlib
+reportlab
+gunicorn
